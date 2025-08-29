@@ -1,0 +1,14 @@
+{"level":"DEBUG","time":"2025-08-27T22:57:59.565+0800","caller":"gin-demo/main.go:35","msg":"logger init success..."}
+{"level":"ERROR","time":"2025-08-27T22:57:59.608+0800","caller":"mysql/mysql.go:24","msg":"mysql connect err:%v\n","error":"Error 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)"}
+{"level":"DEBUG","time":"2025-08-29T23:03:20.424+0800","caller":"gin-demo/main.go:34","msg":"logger init success..."}
+{"level":"DEBUG","time":"2025-08-29T23:03:54.140+0800","caller":"gin-demo/main.go:34","msg":"logger init success..."}
+{"level":"DEBUG","time":"2025-08-29T23:04:30.173+0800","caller":"gin-demo/main.go:34","msg":"logger init success..."}
+{"level":"DEBUG","time":"2025-08-29T23:05:39.721+0800","caller":"gin-demo/main.go:34","msg":"logger init success..."}
+{"level":"INFO","time":"2025-08-29T23:06:55.013+0800","caller":"gin-demo/main.go:72","msg":"Shutdown Server ..."}
+{"level":"INFO","time":"2025-08-29T23:06:55.023+0800","caller":"gin-demo/main.go:81","msg":"Server exiting"}
+{"level":"DEBUG","time":"2025-08-29T23:07:04.144+0800","caller":"gin-demo/main.go:34","msg":"logger init success..."}
+{"level":"INFO","time":"2025-08-29T23:07:08.004+0800","caller":"gin-demo/main.go:72","msg":"Shutdown Server ..."}
+{"level":"INFO","time":"2025-08-29T23:07:08.005+0800","caller":"gin-demo/main.go:81","msg":"Server exiting"}
+{"level":"DEBUG","time":"2025-08-29T23:07:39.867+0800","caller":"gin-demo/main.go:34","msg":"logger init success..."}
+{"level":"INFO","time":"2025-08-29T23:09:05.497+0800","caller":"gin-demo/main.go:72","msg":"Shutdown Server ..."}
+{"level":"INFO","time":"2025-08-29T23:09:05.503+0800","caller":"gin-demo/main.go:81","msg":"Server exiting"}
