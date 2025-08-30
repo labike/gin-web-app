@@ -12,3 +12,6 @@
 {"level":"DEBUG","time":"2025-08-29T23:07:39.867+0800","caller":"gin-demo/main.go:34","msg":"logger init success..."}
 {"level":"INFO","time":"2025-08-29T23:09:05.497+0800","caller":"gin-demo/main.go:72","msg":"Shutdown Server ..."}
 {"level":"INFO","time":"2025-08-29T23:09:05.503+0800","caller":"gin-demo/main.go:81","msg":"Server exiting"}
+{"level":"DEBUG","time":"2025-08-30T14:16:35.850+0800","caller":"gin-demo/main.go:38","msg":"logger init success..."}
+{"level":"INFO","time":"2025-08-30T14:16:39.871+0800","caller":"gin-demo/main.go:76","msg":"Shutdown Server ..."}
+{"level":"INFO","time":"2025-08-30T14:16:39.874+0800","caller":"gin-demo/main.go:85","msg":"Server exiting"}

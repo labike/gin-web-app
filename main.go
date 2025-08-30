@@ -20,7 +20,11 @@ import (
 
 func main() {
 	// 1. 加载配置
-	if err := settings.Init(); err != nil {
+	if len(os.Args) < 2 {
+		fmt.Printf("need config file path\n")
+		return
+	}
+	if err := settings.Init(os.Args[1]); err != nil {
 		fmt.Printf("配置文件初始化失败, err:%v\n", err)
 		return
 	}

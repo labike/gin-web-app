@@ -45,11 +45,14 @@ type RedisConfig struct {
 	PoolSize int    `mapstructure:"pool_size"`
 }
 
-func Init() (err error) {
+func Init(filePath string) (err error) {
 	// viper.SetConfigFile("config.yaml")
-	viper.SetConfigName("config") // 制定配置文件名称
-	//viper.SetConfigType("yaml")   // 指定配置文件类型
-	viper.AddConfigPath(".") // 指定查找配置文件路径
+	// viper.SetConfigType("yaml")   // 指定配置文件类型(通常用于从远程比如etcd读取配置)
+
+	// viper.SetConfigName("config") // 制定配置文件名称
+	// viper.AddConfigPath(".") // 指定查找配置文件路径
+
+	viper.SetConfigFile(filePath)
 
 	err = viper.ReadInConfig() // 读取配置信息
 	if err != nil {
