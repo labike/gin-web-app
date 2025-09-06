@@ -1,0 +1,3 @@
+controller服务的入口，负责处理路由，参数校验，请求转发
+Logic/Service负责处理业务逻辑
+DAO/Repository负责数据与存储相关功能

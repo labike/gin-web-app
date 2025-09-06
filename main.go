@@ -3,9 +3,12 @@ package main
 import (
 	"context"
 	"fmt"
+	"gin-demo/controller"
 	"gin-demo/dao/mysql"
 	"gin-demo/dao/redis"
 	"gin-demo/logger"
+	"gin-demo/models"
+	"gin-demo/pkg/snowflake"
 	"gin-demo/routes"
 	"gin-demo/settings"
 	"log"
@@ -15,22 +18,27 @@ import (
 	"syscall"
 	"time"
 
+	"github.com/go-playground/validator/v10"
 	"go.uber.org/zap"
 )
 
 func main() {
 	// 1. 加载配置
-	if len(os.Args) < 2 {
-		fmt.Printf("need config file path\n")
-		return
-	}
-	if err := settings.Init(os.Args[1]); err != nil {
+	//if len(os.Args) < 2 {
+	//	fmt.Printf("need config file path\n")
+	//	return
+	//}
+	//if err := settings.Init(os.Args[1]); err != nil {
+	//	fmt.Printf("配置文件初始化失败, err:%v\n", err)
+	//	return
+	//}
+	if err := settings.Init(); err != nil {
 		fmt.Printf("配置文件初始化失败, err:%v\n", err)
 		return
 	}
 
 	// 2. 初始化日志
-	if err := logger.Init(settings.Conf.LogConfig); err != nil {
+	if err := logger.Init(settings.Conf.LogConfig, settings.Conf.Mode); err != nil {
 		fmt.Printf("日志初始化失败, err:%v\n", err)
 		return
 	}
@@ -51,8 +59,20 @@ func main() {
 	}
 	defer redis.Close()
 
+	// 初始化用户id
+	if err := snowflake.Init(settings.Conf.StartTime, settings.Conf.MachineID); err != nil {
+		fmt.Printf("init snowflake err:%v\n", err)
+		return
+	}
+
+	// 初始化翻译器
+	if err := controller.InitTrans("zh"); err != nil {
+		fmt.Printf("init translator err:%v\n", err)
+		return
+	}
+
 	// 5. 注册路由
-	r := routes.SetUpRouter()
+	r := routes.SetUpRouter(settings.Conf.Mode)
 	srv := &http.Server{
 		Addr:    fmt.Sprintf(":%d", settings.Conf.Port),
 		Handler: r,
@@ -84,4 +104,12 @@ func main() {
 
 	zap.L().Info("Server exiting")
 	// 6. 启动服务
+}
+
+func SignUpParamStructLevelValidation(sl validator.StructLevel) {
+	su := sl.Current().Interface().(models.ParamSignUp)
+
+	if su.Password != su.RePassword {
+		sl.ReportError(su.RePassword, "re_password", "RePassword", "eqfield", "password")
+	}
 }

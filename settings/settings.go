@@ -10,10 +10,13 @@ import (
 var Conf = new(AppConfig)
 
 type AppConfig struct {
-	Name         string `mapstructure:"name"`
-	Mode         string `mapstructure:"mode"`
-	Version      string `mapstructure:"version"`
-	Port         int    `mapstructure:"port"`
+	Name      string `mapstructure:"name"`
+	Mode      string `mapstructure:"mode"`
+	Version   string `mapstructure:"version"`
+	Port      int    `mapstructure:"port"`
+	StartTime string `mapstructure:"start_time"`
+	MachineID int64  `mapstructure:"machine_id"`
+
 	*LogConfig   `mapstructure:"log"`
 	*MySQLConfig `mapstructure:"mysql"`
 	*RedisConfig `mapstructure:"redis"`
@@ -45,14 +48,14 @@ type RedisConfig struct {
 	PoolSize int    `mapstructure:"pool_size"`
 }
 
-func Init(filePath string) (err error) {
+func Init() (err error) {
 	// viper.SetConfigFile("config.yaml")
 	// viper.SetConfigType("yaml")   // 指定配置文件类型(通常用于从远程比如etcd读取配置)
 
-	// viper.SetConfigName("config") // 制定配置文件名称
-	// viper.AddConfigPath(".") // 指定查找配置文件路径
+	viper.SetConfigName("config") // 制定配置文件名称
+	viper.AddConfigPath(".")      // 指定查找配置文件路径
 
-	viper.SetConfigFile(filePath)
+	//viper.SetConfigFile(filePath)
 
 	err = viper.ReadInConfig() // 读取配置信息
 	if err != nil {
