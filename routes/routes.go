@@ -26,7 +26,7 @@ func SetUpRouter(mode string) *gin.Engine {
 	})
 
 	r.GET("/ping", middleware.JWTAuthMiddleware(), func(c *gin.Context) {
-		c.String(http.StatusOK, "pong")
+		c.String(http.StatusOK, "pong---")
 	})
 
 	r.NoRoute(func(c *gin.Context) {
