@@ -4,17 +4,10 @@ import (
 	"crypto/md5"
 	"database/sql"
 	"encoding/hex"
-	"errors"
 	"gin-demo/models"
 )
 
 const secret = "jf0ifo9wrhruf9#F321G$#Y$%R!@R"
-
-var (
-	ErrorUserExists      = errors.New("用户已存在")
-	ErrorUserNotExists   = errors.New("用户不存在")
-	ErrorPasswordInvalid = errors.New("密码错误")
-)
 
 func CheckUserExists(username string) (err error) {
 	sqlStr := `select count(user_id) from user where username=?`
@@ -61,5 +54,12 @@ func Login(user *models.User) (err error) {
 	if password != user.Password {
 		return ErrorPasswordInvalid
 	}
+	return
+}
+
+func GetUserById(id int64) (user *models.User, err error) {
+	user = new(models.User)
+	sqlStr := `select user_id, username from user where user_id=?`
+	err = db.Get(user, sqlStr, id)
 	return
 }

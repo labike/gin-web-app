@@ -2,6 +2,7 @@ package controller
 
 import (
 	"errors"
+	"fmt"
 	"gin-demo/dao/mysql"
 	"gin-demo/logic"
 	"gin-demo/models"
@@ -79,7 +80,7 @@ func Login(c *gin.Context) {
 		return
 	}
 	// 处理业务逻辑
-	token, err := logic.Login(&p)
+	user, err := logic.Login(&p)
 	if err != nil {
 		zap.L().Error("logic.Login failed err", zap.String("username", p.Username), zap.Error(err))
 		//c.JSON(http.StatusOK, gin.H{
@@ -96,5 +97,9 @@ func Login(c *gin.Context) {
 	//c.JSON(http.StatusOK, gin.H{
 	//	"msg": "登录成功",
 	//})
-	ResponseSuccess(c, token)
+	ResponseSuccess(c, gin.H{
+		"user":      fmt.Sprintf("%d", user.UserID),
+		"user_name": user.Username,
+		"token":     user.Token,
+	})
 }

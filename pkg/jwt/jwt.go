@@ -5,9 +5,10 @@ import (
 	"time"
 
 	"github.com/dgrijalva/jwt-go"
+	"github.com/spf13/viper"
 )
 
-const TokenExpireDuration = time.Hour * 2
+//const TokenExpireDuration = time.Hour * 24 * 365
 
 var mySecret = []byte("@#T$Y$#YY$RHGetgqt2asfr2r1rbvcnh&*O")
 
@@ -22,7 +23,7 @@ func GetToken(userID int64, username string) (string, error) {
 		userID,
 		username,
 		jwt.StandardClaims{
-			ExpiresAt: time.Now().Add(TokenExpireDuration).Unix(),
+			ExpiresAt: time.Now().Add(time.Duration(viper.GetInt("auth.jwt_expires")) * time.Hour).Unix(),
 			Issuer:    "gin_webapp",
 		},
 	}

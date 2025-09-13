@@ -20,14 +20,26 @@ func SetUpRouter(mode string) *gin.Engine {
 	r.POST("/signup", controller.SignUpHandler)
 	// 登录
 	r.POST("/login", controller.Login)
+	// 帖子列表
+	v1 := r.Group("/api/v1")
+	v1.Use(middleware.JWTAuthMiddleware())
 
-	r.GET("/", func(c *gin.Context) {
-		c.String(http.StatusOK, "hello gin")
-	})
+	{
+		v1.GET("/community", controller.CommunityHandler)
+		v1.GET("/community/:id", controller.CommunityDetailHandler)
 
-	r.GET("/ping", middleware.JWTAuthMiddleware(), func(c *gin.Context) {
-		c.String(http.StatusOK, "pong---")
-	})
+		v1.POST("/create", controller.CreatePostHandler)
+		v1.GET("/post/:id", controller.GetPostDetailHandler)
+		v1.GET("/posts", controller.GetPostListHandler)
+	}
+
+	//r.GET("/", func(c *gin.Context) {
+	//	c.String(http.StatusOK, "hello gin")
+	//})
+	//
+	//r.GET("/ping", middleware.JWTAuthMiddleware(), func(c *gin.Context) {
+	//	c.String(http.StatusOK, "pong---")
+	//})
 
 	r.NoRoute(func(c *gin.Context) {
 		c.JSON(http.StatusOK, gin.H{

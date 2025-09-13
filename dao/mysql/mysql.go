@@ -19,7 +19,7 @@ func Init(cfg *settings.MySQLConfig) (err error) {
 	//	viper.GetInt("mysql.port"),
 	//	viper.GetString("mysql.dbname"),
 	//)
-	dsn := fmt.Sprintf("%s:%s@tcp(%s:%d)/%s?charset=utf8mb4&parseTime=True",
+	dsn := fmt.Sprintf("%s:%s@tcp(%s:%d)/%s?charset=utf8mb4&parseTime=True&loc=Local",
 		cfg.User,
 		cfg.Password,
 		cfg.Host,

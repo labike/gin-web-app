@@ -71,3 +71,83 @@
 {"level":"INFO","time":"2025-09-03T23:22:41.745+0800","caller":"gin-demo/main.go:105","msg":"Server exiting"}
 {"level":"DEBUG","time":"2025-09-06T15:33:47.459+0800","caller":"gin-demo/main.go:46","msg":"logger init success..."}
 {"level":"DEBUG","time":"2025-09-06T15:34:36.208+0800","caller":"gin-demo/main.go:46","msg":"logger init success..."}
+{"level":"DEBUG","time":"2025-09-07T10:35:05.077+0800","caller":"gin-demo/main.go:46","msg":"logger init success..."}
+{"level":"INFO","time":"2025-09-07T10:37:07.128+0800","caller":"logger/logger.go:86","msg":"/api/v1/community","status":200,"method":"GET","path":"/api/v1/community","query":"","ip":"::1","user-agent":"PostmanRuntime/7.45.0","errors":"","cost":0.001317667}
+{"level":"DEBUG","time":"2025-09-07T10:37:58.299+0800","caller":"gin-demo/main.go:46","msg":"logger init success..."}
+{"level":"INFO","time":"2025-09-07T10:38:02.021+0800","caller":"logger/logger.go:86","msg":"/api/v1/community","status":200,"method":"GET","path":"/api/v1/community","query":"","ip":"::1","user-agent":"PostmanRuntime/7.45.0","errors":"","cost":0.000533}
+{"level":"INFO","time":"2025-09-07T10:38:19.121+0800","caller":"logger/logger.go:86","msg":"/login","status":200,"method":"POST","path":"/login","query":"","ip":"::1","user-agent":"PostmanRuntime/7.45.0","errors":"","cost":0.044126292}
+{"level":"INFO","time":"2025-09-07T10:38:40.228+0800","caller":"logger/logger.go:86","msg":"/api/v1/community","status":200,"method":"GET","path":"/api/v1/community","query":"","ip":"::1","user-agent":"PostmanRuntime/7.45.0","errors":"","cost":0.007750542}
+{"level":"DEBUG","time":"2025-09-07T10:41:02.440+0800","caller":"gin-demo/main.go:46","msg":"logger init success..."}
+{"level":"DEBUG","time":"2025-09-07T10:44:15.750+0800","caller":"gin-demo/main.go:46","msg":"logger init success..."}
+{"level":"DEBUG","time":"2025-09-07T10:44:34.034+0800","caller":"gin-demo/main.go:46","msg":"logger init success..."}
+{"level":"DEBUG","time":"2025-09-07T11:49:55.010+0800","caller":"gin-demo/main.go:46","msg":"logger init success..."}
+{"level":"DEBUG","time":"2025-09-07T11:50:44.187+0800","caller":"gin-demo/main.go:46","msg":"logger init success..."}
+{"level":"DEBUG","time":"2025-09-07T11:51:09.326+0800","caller":"gin-demo/main.go:46","msg":"logger init success..."}
+{"level":"DEBUG","time":"2025-09-07T11:52:07.358+0800","caller":"gin-demo/main.go:46","msg":"logger init success..."}
+{"level":"INFO","time":"2025-09-07T11:52:14.560+0800","caller":"logger/logger.go:86","msg":"/login","status":200,"method":"POST","path":"/login","query":"","ip":"::1","user-agent":"PostmanRuntime/7.45.0","errors":"","cost":0.029999291}
+{"level":"INFO","time":"2025-09-07T11:53:04.471+0800","caller":"logger/logger.go:86","msg":"/api/v1/community/1","status":200,"method":"GET","path":"/api/v1/community/1","query":"","ip":"::1","user-agent":"PostmanRuntime/7.45.0","errors":"","cost":0.008388042}
+{"level":"INFO","time":"2025-09-07T11:53:26.682+0800","caller":"logger/logger.go:86","msg":"/api/v1/community/2","status":200,"method":"GET","path":"/api/v1/community/2","query":"","ip":"::1","user-agent":"PostmanRuntime/7.45.0","errors":"","cost":0.000710792}
+{"level":"INFO","time":"2025-09-07T12:00:28.843+0800","caller":"logger/logger.go:86","msg":"/api/v1/community/dg","status":200,"method":"GET","path":"/api/v1/community/dg","query":"","ip":"::1","user-agent":"PostmanRuntime/7.45.0","errors":"","cost":0.002596334}
+{"level":"INFO","time":"2025-09-07T12:00:33.348+0800","caller":"logger/logger.go:86","msg":"/api/v1/community/1","status":200,"method":"GET","path":"/api/v1/community/1","query":"","ip":"::1","user-agent":"PostmanRuntime/7.45.0","errors":"","cost":0.019490541}
+{"level":"DEBUG","time":"2025-09-13T09:50:32.206+0800","caller":"gin-demo/main.go:46","msg":"logger init success..."}
+{"level":"INFO","time":"2025-09-13T09:50:33.518+0800","caller":"gin-demo/main.go:96","msg":"Shutdown Server ..."}
+{"level":"INFO","time":"2025-09-13T09:50:33.523+0800","caller":"gin-demo/main.go:105","msg":"Server exiting"}
+{"level":"DEBUG","time":"2025-09-13T09:50:39.764+0800","caller":"gin-demo/main.go:46","msg":"logger init success..."}
+{"level":"INFO","time":"2025-09-13T09:51:23.167+0800","caller":"logger/logger.go:86","msg":"/api/v1/create","status":200,"method":"POST","path":"/api/v1/create","query":"","ip":"::1","user-agent":"PostmanRuntime/7.45.0","errors":"","cost":0.002578417}
+{"level":"DEBUG","time":"2025-09-13T09:52:15.489+0800","caller":"gin-demo/main.go:46","msg":"logger init success..."}
+{"level":"DEBUG","time":"2025-09-13T09:52:34.256+0800","caller":"gin-demo/main.go:46","msg":"logger init success..."}
+{"level":"DEBUG","time":"2025-09-13T09:52:52.912+0800","caller":"gin-demo/main.go:46","msg":"logger init success..."}
+{"level":"DEBUG","time":"2025-09-13T09:53:22.413+0800","caller":"gin-demo/main.go:46","msg":"logger init success..."}
+{"level":"ERROR","time":"2025-09-13T09:53:26.709+0800","caller":"controller/post.go:15","msg":"create post failed","error":"Key: 'Post.author_id' Error:Field validation for 'author_id' failed on the 'required' tag\nKey: 'Post.community_id' Error:Field validation for 'community_id' failed on the 'required' tag"}
+{"level":"DEBUG","time":"2025-09-13T09:53:26.710+0800","caller":"controller/post.go:16","msg":"create post params","err":"Key: 'Post.author_id' Error:Field validation for 'author_id' failed on the 'required' tag\nKey: 'Post.community_id' Error:Field validation for 'community_id' failed on the 'required' tag"}
+{"level":"INFO","time":"2025-09-13T09:53:26.710+0800","caller":"logger/logger.go:86","msg":"/api/v1/create","status":200,"method":"POST","path":"/api/v1/create","query":"","ip":"::1","user-agent":"PostmanRuntime/7.45.0","errors":"","cost":0.000736791}
+{"level":"DEBUG","time":"2025-09-13T09:54:26.852+0800","caller":"gin-demo/main.go:46","msg":"logger init success..."}
+{"level":"INFO","time":"2025-09-13T09:54:54.845+0800","caller":"logger/logger.go:86","msg":"/api/v1/create","status":200,"method":"POST","path":"/api/v1/create","query":"","ip":"::1","user-agent":"PostmanRuntime/7.45.0","errors":"","cost":0.056761916}
+{"level":"DEBUG","time":"2025-09-13T09:55:43.982+0800","caller":"gin-demo/main.go:46","msg":"logger init success..."}
+{"level":"DEBUG","time":"2025-09-13T10:08:57.146+0800","caller":"gin-demo/main.go:46","msg":"logger init success..."}
+{"level":"INFO","time":"2025-09-13T10:09:50.136+0800","caller":"logger/logger.go:86","msg":"/api/v1/community","status":200,"method":"GET","path":"/api/v1/community","query":"","ip":"::1","user-agent":"PostmanRuntime/7.45.0","errors":"","cost":0.019857875}
+{"level":"ERROR","time":"2025-09-13T10:12:36.370+0800","caller":"controller/post.go:49","msg":"logic.GetPostById failed","error":"sql: Scan error on column index 4, name \"create_time\": unsupported Scan, storing driver.Value type int64 into type *time.Time"}
+{"level":"INFO","time":"2025-09-13T10:12:36.376+0800","caller":"logger/logger.go:86","msg":"/api/v1/post/4377573228285952","status":200,"method":"GET","path":"/api/v1/post/4377573228285952","query":"","ip":"::1","user-agent":"PostmanRuntime/7.45.0","errors":"","cost":0.011072875}
+{"level":"DEBUG","time":"2025-09-13T10:18:59.232+0800","caller":"gin-demo/main.go:46","msg":"logger init success..."}
+{"level":"ERROR","time":"2025-09-13T10:19:22.674+0800","caller":"controller/post.go:49","msg":"logic.GetPostById failed","error":"sql: Scan error on column index 4, name \"create_time\": unsupported Scan, storing driver.Value type int64 into type *time.Time"}
+{"level":"INFO","time":"2025-09-13T10:19:22.680+0800","caller":"logger/logger.go:86","msg":"/api/v1/post/4377573228285952","status":200,"method":"GET","path":"/api/v1/post/4377573228285952","query":"","ip":"::1","user-agent":"PostmanRuntime/7.45.0","errors":"","cost":0.009748792}
+{"level":"DEBUG","time":"2025-09-13T10:23:08.739+0800","caller":"gin-demo/main.go:46","msg":"logger init success..."}
+{"level":"ERROR","time":"2025-09-13T10:24:38.481+0800","caller":"controller/post.go:49","msg":"logic.GetPostById failed","error":"sql: Scan error on column index 4, name \"create_time\": unsupported Scan, storing driver.Value type int64 into type *time.Time"}
+{"level":"INFO","time":"2025-09-13T10:24:38.487+0800","caller":"logger/logger.go:86","msg":"/api/v1/post/4377573228285952","status":200,"method":"GET","path":"/api/v1/post/4377573228285952","query":"","ip":"::1","user-agent":"PostmanRuntime/7.45.0","errors":"","cost":0.01081275}
+{"level":"DEBUG","time":"2025-09-13T10:38:37.107+0800","caller":"gin-demo/main.go:46","msg":"logger init success..."}
+{"level":"INFO","time":"2025-09-13T10:38:47.284+0800","caller":"logger/logger.go:86","msg":"/api/v1/post/4377573228285952","status":200,"method":"GET","path":"/api/v1/post/4377573228285952","query":"","ip":"::1","user-agent":"PostmanRuntime/7.45.0","errors":"","cost":0.006188958}
+{"level":"DEBUG","time":"2025-09-13T10:41:58.712+0800","caller":"gin-demo/main.go:46","msg":"logger init success..."}
+{"level":"DEBUG","time":"2025-09-13T10:42:12.368+0800","caller":"gin-demo/main.go:46","msg":"logger init success..."}
+{"level":"DEBUG","time":"2025-09-13T10:55:15.373+0800","caller":"gin-demo/main.go:46","msg":"logger init success..."}
+{"level":"DEBUG","time":"2025-09-13T10:57:20.336+0800","caller":"gin-demo/main.go:46","msg":"logger init success..."}
+{"level":"DEBUG","time":"2025-09-13T10:57:40.411+0800","caller":"gin-demo/main.go:46","msg":"logger init success..."}
+{"level":"DEBUG","time":"2025-09-13T10:58:38.165+0800","caller":"gin-demo/main.go:46","msg":"logger init success..."}
+{"level":"DEBUG","time":"2025-09-13T10:59:37.280+0800","caller":"gin-demo/main.go:46","msg":"logger init success..."}
+{"level":"INFO","time":"2025-09-13T11:00:00.638+0800","caller":"logger/logger.go:86","msg":"/api/v1/post/4377573228285952","status":200,"method":"GET","path":"/api/v1/post/4377573228285952","query":"","ip":"::1","user-agent":"PostmanRuntime/7.45.0","errors":"","cost":0.051558208}
+{"level":"DEBUG","time":"2025-09-13T11:00:13.984+0800","caller":"gin-demo/main.go:46","msg":"logger init success..."}
+{"level":"INFO","time":"2025-09-13T11:00:17.725+0800","caller":"logger/logger.go:86","msg":"/api/v1/post/4377573228285952","status":200,"method":"GET","path":"/api/v1/post/4377573228285952","query":"","ip":"::1","user-agent":"PostmanRuntime/7.45.0","errors":"","cost":0.011544166}
+{"level":"INFO","time":"2025-09-13T11:01:29.131+0800","caller":"logger/logger.go:86","msg":"/api/v1/post/4377573228285952","status":200,"method":"GET","path":"/api/v1/post/4377573228285952","query":"","ip":"::1","user-agent":"PostmanRuntime/7.45.0","errors":"","cost":0.002592042}
+{"level":"DEBUG","time":"2025-09-13T11:02:05.285+0800","caller":"gin-demo/main.go:46","msg":"logger init success..."}
+{"level":"INFO","time":"2025-09-13T11:02:08.709+0800","caller":"logger/logger.go:86","msg":"/api/v1/post/4377573228285952","status":200,"method":"GET","path":"/api/v1/post/4377573228285952","query":"","ip":"::1","user-agent":"PostmanRuntime/7.45.0","errors":"","cost":0.009186125}
+{"level":"DEBUG","time":"2025-09-13T11:04:25.262+0800","caller":"gin-demo/main.go:46","msg":"logger init success..."}
+{"level":"DEBUG","time":"2025-09-13T11:14:55.899+0800","caller":"gin-demo/main.go:46","msg":"logger init success..."}
+{"level":"INFO","time":"2025-09-13T11:15:32.037+0800","caller":"logger/logger.go:86","msg":"/api/v1/post","status":200,"method":"GET","path":"/api/v1/post","query":"","ip":"::1","user-agent":"PostmanRuntime/7.45.0","errors":"","cost":0.012859417}
+{"level":"INFO","time":"2025-09-13T11:17:05.240+0800","caller":"logger/logger.go:86","msg":"/api/v1/create","status":200,"method":"POST","path":"/api/v1/create","query":"","ip":"::1","user-agent":"PostmanRuntime/7.45.0","errors":"","cost":0.019023375}
+{"level":"INFO","time":"2025-09-13T11:17:16.010+0800","caller":"logger/logger.go:86","msg":"/api/v1/post","status":200,"method":"GET","path":"/api/v1/post","query":"","ip":"::1","user-agent":"PostmanRuntime/7.45.0","errors":"","cost":0.004880292}
+{"level":"INFO","time":"2025-09-13T11:17:58.357+0800","caller":"logger/logger.go:86","msg":"/api/v1/create","status":200,"method":"POST","path":"/api/v1/create","query":"","ip":"::1","user-agent":"PostmanRuntime/7.45.0","errors":"","cost":0.002644958}
+{"level":"INFO","time":"2025-09-13T11:18:00.990+0800","caller":"logger/logger.go:86","msg":"/api/v1/post","status":200,"method":"GET","path":"/api/v1/post","query":"","ip":"::1","user-agent":"PostmanRuntime/7.45.0","errors":"","cost":0.0032645}
+{"level":"INFO","time":"2025-09-13T11:18:19.726+0800","caller":"logger/logger.go:86","msg":"/api/v1/post","status":200,"method":"GET","path":"/api/v1/post","query":"","ip":"::1","user-agent":"PostmanRuntime/7.45.0","errors":"","cost":0.003981417}
+{"level":"INFO","time":"2025-09-13T11:18:29.218+0800","caller":"logger/logger.go:86","msg":"/api/v1/community","status":200,"method":"GET","path":"/api/v1/community","query":"","ip":"::1","user-agent":"PostmanRuntime/7.45.0","errors":"","cost":0.00082275}
+{"level":"INFO","time":"2025-09-13T11:19:08.287+0800","caller":"logger/logger.go:86","msg":"/api/v1/post","status":200,"method":"GET","path":"/api/v1/post","query":"","ip":"::1","user-agent":"PostmanRuntime/7.45.0","errors":"","cost":0.009888083}
+{"level":"DEBUG","time":"2025-09-13T11:45:07.253+0800","caller":"gin-demo/main.go:46","msg":"logger init success..."}
+{"level":"INFO","time":"2025-09-13T11:45:22.243+0800","caller":"logger/logger.go:86","msg":"/api/v1/posts","status":200,"method":"GET","path":"/api/v1/posts","query":"","ip":"::1","user-agent":"PostmanRuntime/7.45.0","errors":"","cost":0.040837334}
+{"level":"INFO","time":"2025-09-13T11:45:44.714+0800","caller":"logger/logger.go:86","msg":"/api/v1/posts","status":200,"method":"GET","path":"/api/v1/posts","query":"pageNo=1&pageSize=10","ip":"::1","user-agent":"PostmanRuntime/7.45.0","errors":"","cost":0.003351375}
+{"level":"INFO","time":"2025-09-13T11:46:06.176+0800","caller":"logger/logger.go:86","msg":"/api/v1/posts","status":200,"method":"GET","path":"/api/v1/posts","query":"pageNo=1&pageSize=10","ip":"::1","user-agent":"PostmanRuntime/7.45.0","errors":"","cost":0.005238167}
+{"level":"INFO","time":"2025-09-13T11:46:53.380+0800","caller":"logger/logger.go:86","msg":"/api/v1/posts","status":200,"method":"GET","path":"/api/v1/posts","query":"pageSize=1","ip":"::1","user-agent":"PostmanRuntime/7.45.0","errors":"","cost":0.0059075}
+{"level":"INFO","time":"2025-09-13T11:47:19.104+0800","caller":"logger/logger.go:86","msg":"/api/v1/posts","status":200,"method":"GET","path":"/api/v1/posts","query":"pageNo=2&pageSize=1","ip":"::1","user-agent":"PostmanRuntime/7.45.0","errors":"","cost":0.006976958}
+{"level":"INFO","time":"2025-09-13T11:47:25.843+0800","caller":"logger/logger.go:86","msg":"/api/v1/posts","status":200,"method":"GET","path":"/api/v1/posts","query":"pageNo=3&pageSize=1","ip":"::1","user-agent":"PostmanRuntime/7.45.0","errors":"","cost":0.002390917}
+{"level":"INFO","time":"2025-09-13T11:47:32.947+0800","caller":"logger/logger.go:86","msg":"/api/v1/posts","status":200,"method":"GET","path":"/api/v1/posts","query":"pageNo=1&pageSize=2","ip":"::1","user-agent":"PostmanRuntime/7.45.0","errors":"","cost":0.00358325}
+{"level":"DEBUG","time":"2025-09-13T11:50:09.117+0800","caller":"gin-demo/main.go:46","msg":"logger init success..."}
+{"level":"INFO","time":"2025-09-13T11:50:23.237+0800","caller":"logger/logger.go:86","msg":"/api/v1/posts","status":200,"method":"GET","path":"/api/v1/posts","query":"pageNo=1&pageSize=1","ip":"::1","user-agent":"PostmanRuntime/7.45.0","errors":"","cost":0.011086042}
+{"level":"DEBUG","time":"2025-09-13T11:50:47.212+0800","caller":"gin-demo/main.go:46","msg":"logger init success..."}
+{"level":"INFO","time":"2025-09-13T11:50:57.214+0800","caller":"logger/logger.go:86","msg":"/api/v1/posts","status":200,"method":"GET","path":"/api/v1/posts","query":"pageNo=1&pageSize=3","ip":"::1","user-agent":"PostmanRuntime/7.45.0","errors":"","cost":0.012252459}
