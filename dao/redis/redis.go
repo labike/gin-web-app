@@ -8,7 +8,9 @@ import (
 	"github.com/redis/go-redis/v9"
 )
 
-var rdb *redis.Client
+var (
+	client *redis.Client
+)
 
 func Init(cfg *settings.RedisConfig) (err error) {
 	//rdb = redis.NewClient(&redis.Options{
@@ -17,17 +19,17 @@ func Init(cfg *settings.RedisConfig) (err error) {
 	//	DB:       viper.GetInt("redis.db"),
 	//	PoolSize: viper.GetInt("redis.pool_size"),
 	//})
-	rdb = redis.NewClient(&redis.Options{
+	client = redis.NewClient(&redis.Options{
 		Addr:     fmt.Sprintf("%s:%d", cfg.Host, cfg.Port),
 		Password: cfg.Password,
 		DB:       cfg.DB,
 		PoolSize: cfg.PoolSize,
 	})
 
-	_, err = rdb.Ping(context.Background()).Result()
+	_, err = client.Ping(context.Background()).Result()
 	return err
 }
 
 func Close() {
-	_ = rdb.Close()
+	_ = client.Close()
 }

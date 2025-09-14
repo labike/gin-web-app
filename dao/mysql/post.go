@@ -1,6 +1,11 @@
 package mysql
 
-import "gin-demo/models"
+import (
+	"gin-demo/models"
+	"strings"
+
+	"github.com/jmoiron/sqlx"
+)
 
 func CreatePost(p *models.Post) (err error) {
 	sqlStr := `insert into post (
@@ -22,8 +27,31 @@ func GetPostById(pid int64) (post *models.Post, err error) {
 }
 
 func GetPostList(pageNo, pageSize int64) (posts []*models.Post, err error) {
-	sqlStr := `select post_id, title, content, author_id, community_id, create_time from post limit ?,?`
+	sqlStr := `select
+        post_id,
+        title,
+        content,
+        author_id,
+        community_id,
+        create_time from post ORDER BY create_time DESC limit ?,?`
 	posts = make([]*models.Post, 0, 2)
 	err = db.Select(&posts, sqlStr, (pageNo-1)*pageSize, pageSize)
+	return
+}
+
+func GetPostListByScoreOrTime(ids []string) (postList []*models.Post, err error) {
+	sqlStr := `select
+        post_id,
+        title,
+        content,
+        author_id,
+        community_id,
+        create_time from post where post_id in (?) order by FIND_IN_SET(post_id, ?)`
+	query, args, err := sqlx.In(sqlStr, ids, strings.Join(ids, ","))
+	if err != nil {
+		return nil, err
+	}
+	query = db.Rebind(query)
+	err = db.Select(&postList, query, args...)
 	return
 }

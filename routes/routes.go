@@ -31,6 +31,9 @@ func SetUpRouter(mode string) *gin.Engine {
 		v1.POST("/create", controller.CreatePostHandler)
 		v1.GET("/post/:id", controller.GetPostDetailHandler)
 		v1.GET("/posts", controller.GetPostListHandler)
+
+		v1.POST("/vote", controller.VoteHandler)
+		v1.GET("/posts2", controller.GetPostListHandler2)
 	}
 
 	//r.GET("/", func(c *gin.Context) {

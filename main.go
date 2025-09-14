@@ -22,6 +22,21 @@ import (
 	"go.uber.org/zap"
 )
 
+// @title gin_webapp接口文档
+// @version 0.1.0
+// @description gin webapp接口文档
+// @termsOfService
+
+// @contact.name API Support
+// @contact.url
+// @contact.email labike12345@gmail.com
+
+// @license.name Apache 2.0
+// @license.url
+
+// @host http://localhost:8081
+// @BasePath http://localhost:8081/api/v1/xxx
+
 func main() {
 	// 1. 加载配置
 	//if len(os.Args) < 2 {
