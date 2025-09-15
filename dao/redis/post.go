@@ -63,9 +63,10 @@ func GetCommunityPostList(c *gin.Context, p *models.ParamPostList) ([]string, er
 	if client.Exists(c, key).Val() < 1 {
 		// 不存在，需要计算
 		pipeline := client.Pipeline()
-		client.ZInterStore(c, key, redis.ZStore{
+		client.ZInterStore(c, key, &redis.ZStore{
 			Aggregate: "MAX",
-		}, cKey, orderKey)
+			Keys:      []string{cKey, orderKey},
+		})
 		pipeline.Expire(c, key, 60*time.Second)
 		_, err := pipeline.Exec(c)
 		if err != nil {
